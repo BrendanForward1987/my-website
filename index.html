@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mistissini — Hometown Page</title>
+    <meta
+      name="description"
+      content="A simple hometown landing page with a hero, top activities, and a local guide card."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="hero" role="banner">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">Mistissini</h1>
+        <p class="hero__subtitle">
+          Enjoy the largest natural lake in the province of Quebec.
+        </p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section section--mint" aria-labelledby="activities-title">
+        <div class="container">
+          <h2 class="section__title" id="activities-title">Top three activities in Mistissini</h2>
+
+          <ul class="activities" role="list">
+            <li class="activity">
+              <figure class="activity__figure">
+                <img
+                  class="activity__img"
+                  src="./assets/fish-act.jpg"
+                  width="120"
+                  height="120"
+                  alt="A person holding a large fish by the lake"
+                />
+                <figcaption class="activity__caption">
+                  <h3 class="activity__title">Go fishing</h3>
+                  <p class="activity__text">
+                    Mistissini is a world class fishing destination. With trophy fish in 5 different species.
+                  </p>
+                </figcaption>
+              </figure>
+            </li>
+
+            <li class="activity">
+              <figure class="activity__figure">
+                <img
+                  class="activity__img"
+                  src="./assets/culture-act.webp"
+                  width="120"
+                  height="120"
+                  alt="A child in traditional clothing sitting on grass"
+                />
+                <figcaption class="activity__caption">
+                  <h3 class="activity__title">Learn about Cree culture</h3>
+                  <p class="activity__text">
+                    Learn about the Cree culture and history from the people who live here.
+                  </p>
+                </figcaption>
+              </figure>
+            </li>
+
+            <li class="activity">
+              <figure class="activity__figure">
+                <img
+                  class="activity__img"
+                  src="./assets/eeyou-act.jpg"
+                  width="120"
+                  height="120"
+                  alt="Aerial view of forest and water at sunset"
+                />
+                <figcaption class="activity__caption">
+                  <h3 class="activity__title">Explore the Land of Eeyou Istchee</h3>
+                  <p class="activity__text">
+                   The ancestral lands of the Cree people are a vast and beautiful region to explore in all seasons.
+                  </p>
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="guide-title">
+        <div class="container">
+          <h2 class="sr-only" id="guide-title">Meet your local guide</h2>
+
+          <article class="guide-card" aria-label="Local guide profile">
+            <div class="guide-card__media">
+              <img
+                class="guide-card__img"
+                src="./assets/guide-brendan.webp"
+                width="320"
+                height="320"
+                alt="Portrait of a local guide"
+              />
+            </div>
+
+            <div class="guide-card__body">
+              <header class="guide-profile__header">
+                <div class="guide-profile__heading">
+                  <p class="guide-profile__kicker">Your guide</p>
+                  <h3 class="guide-profile__name">Brendan Forward</h3>
+                </div>
+
+                <div class="guide-profile__actions">
+                  <a class="guide-profile__btn" href="#main">Contact guide</a>
+                  <p class="guide-profile__time" aria-label="Local time">
+                    <span class="guide-profile__time-ico" aria-hidden="true">⏲</span>
+                    <time datetime="02:30">2:30 AM</time>
+                    <span class="guide-profile__time-label">Local time</span>
+                  </p>
+                </div>
+              </header>
+
+              <blockquote class="guide-profile__quote">
+                <p>
+                  “I have lived in Mistissini for over 30 years, so I can show you a beautiful community rich in culture, nature, and unforgettable experiences.”
+                </p>
+              </blockquote>
+
+              <dl class="guide-profile__details" aria-label="Guide details">
+                <div class="guide-profile__detail">
+                  <dt>Role</dt>
+                  <dd>Local tourism guide</dd>
+                </div>
+                <div class="guide-profile__detail">
+                  <dt>Specialty</dt>
+                  <dd>Fishing & cultural experiences</dd>
+                </div>
+                <div class="guide-profile__detail">
+                  <dt>Season</dt>
+                  <dd>Year-round</dd>
+                </div>
+              </dl>
+
+              <div class="guide-profile__footer" aria-label="Guide stats">
+                <p class="guide-profile__stat">15 tours hosted</p>
+                <p class="guide-profile__stat">Updated recently</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <small>Built by Brendan Forward.</small>
+      </div>
+    </footer>
+  </body>
+</html>
+
+

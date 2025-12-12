@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="520" viewBox="0 0 440 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#e5f1ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="440" height="520" rx="28" fill="url(#bg)"/>
+
+  <!-- Soft background shapes -->
+  <circle cx="340" cy="140" r="86" fill="#a8d7ff" opacity="0.55"/>
+  <circle cx="120" cy="180" r="64" fill="#eaf3e5" opacity="0.9"/>
+
+  <!-- Head -->
+  <circle cx="220" cy="185" r="78" fill="#f2c7a7"/>
+  <!-- Hair -->
+  <path d="M150 185 C148 130, 190 104, 230 106 C290 110, 318 144, 314 194 C298 162, 278 152, 250 148 C212 142, 184 150, 150 185 Z" fill="#2b2b2b"/>
+
+  <!-- Face -->
+  <circle cx="192" cy="192" r="8" fill="#1d2b45" opacity="0.75"/>
+  <circle cx="248" cy="192" r="8" fill="#1d2b45" opacity="0.75"/>
+  <path d="M198 226 C214 242, 226 242, 242 226" fill="none" stroke="#1d2b45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M205 210 C214 204, 226 204, 235 210" fill="none" stroke="#1d2b45" opacity="0.25" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <rect x="190" y="250" width="60" height="44" rx="18" fill="#f2c7a7"/>
+
+  <!-- Shirt -->
+  <path d="M120 420 C130 330, 172 296, 220 296 C268 296, 310 330, 320 420 C324 456, 306 476, 270 482 L170 482 C134 476, 116 456, 120 420 Z" fill="#1d2b45"/>
+  <path d="M172 306 C182 330, 202 346, 220 346 C238 346, 258 330, 268 306" fill="none" stroke="#ffffff" opacity="0.14" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Cap -->
+  <path d="M148 166 C160 120, 198 96, 240 100 C288 104, 314 138, 312 182 C290 158, 268 148, 242 144 C206 140, 178 146, 148 166 Z" fill="#3b3b3b"/>
+  <rect x="156" y="160" width="172" height="26" rx="13" fill="#2f2f2f"/>
+</svg>
+
+

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d7ff"/>
+      <stop offset="1" stop-color="#eaf6ff"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ecb7e"/>
+      <stop offset="1" stop-color="#4fae6a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="650" fill="url(#sky)"/>
+  <circle cx="1260" cy="115" r="34" fill="#ffffff" opacity="0.9"/>
+  <circle cx="1310" cy="125" r="24" fill="#ffffff" opacity="0.9"/>
+  <circle cx="1225" cy="130" r="22" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Distant buildings -->
+  <rect x="120" y="240" width="320" height="220" rx="8" fill="#e07973"/>
+  <rect x="480" y="250" width="230" height="210" rx="8" fill="#f2d06f"/>
+  <rect x="760" y="235" width="310" height="225" rx="8" fill="#d5726f"/>
+  <rect x="1110" y="250" width="310" height="210" rx="8" fill="#e07973"/>
+
+  <!-- Windows -->
+  <g opacity="0.55" fill="#1b2b45">
+    <rect x="150" y="270" width="20" height="18" rx="2"/>
+    <rect x="185" y="270" width="20" height="18" rx="2"/>
+    <rect x="220" y="270" width="20" height="18" rx="2"/>
+    <rect x="255" y="270" width="20" height="18" rx="2"/>
+    <rect x="290" y="270" width="20" height="18" rx="2"/>
+    <rect x="325" y="270" width="20" height="18" rx="2"/>
+    <rect x="360" y="270" width="20" height="18" rx="2"/>
+
+    <rect x="150" y="305" width="20" height="18" rx="2"/>
+    <rect x="185" y="305" width="20" height="18" rx="2"/>
+    <rect x="220" y="305" width="20" height="18" rx="2"/>
+    <rect x="255" y="305" width="20" height="18" rx="2"/>
+    <rect x="290" y="305" width="20" height="18" rx="2"/>
+    <rect x="325" y="305" width="20" height="18" rx="2"/>
+    <rect x="360" y="305" width="20" height="18" rx="2"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M0,410 C260,360 430,470 650,430 C900,385 1040,520 1340,455 C1450,430 1525,420 1600,430 L1600,650 L0,650 Z" fill="url(#grass)"/>
+  <path d="M220,560 C340,500 430,560 540,540 C650,520 720,610 860,560 C1010,505 1170,610 1380,555" fill="none" stroke="#ffffff" opacity="0.5" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Trees -->
+  <g>
+    <rect x="980" y="410" width="20" height="90" rx="6" fill="#6a4c3b"/>
+    <circle cx="990" cy="395" r="48" fill="#2b7a4b"/>
+    <circle cx="950" cy="410" r="34" fill="#2f8a53"/>
+    <circle cx="1030" cy="415" r="32" fill="#2f8a53"/>
+  </g>
+  <g>
+    <rect x="260" y="430" width="18" height="80" rx="6" fill="#6a4c3b"/>
+    <circle cx="269" cy="420" r="42" fill="#2b7a4b"/>
+    <circle cx="242" cy="435" r="28" fill="#2f8a53"/>
+    <circle cx="296" cy="437" r="26" fill="#2f8a53"/>
+  </g>
+</svg>
+
+
